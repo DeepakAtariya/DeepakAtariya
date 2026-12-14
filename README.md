@@ -23,7 +23,7 @@
 
 | Repo | Why look |
 |------|----------|
-| [**learn-llm-with-atariya**](https://github.com/DeepakAtariya/learn-llm-with-atariya) | LLM fundamentals from the primitives up — tokens, embeddings, semantic search, a provider-agnostic chat wrapper, prompt design. Notes next to runnable code, updated daily. |
+| [**learn-llm-python**](https://github.com/DeepakAtariya/learn-llm-python) | LLM fundamentals from the primitives up — tokens, embeddings, semantic search, a provider-agnostic chat wrapper, prompt design. Notes next to runnable code, updated daily. |
 | [**python-fundamentals**](https://github.com/DeepakAtariya/python-fundamentals) | Core Python that shows up in real backend code — OOP, decorators, generators, context managers, `collections` — plus DSA interview patterns. |
 | [**Open-Telemetry-Template**](https://github.com/DeepakAtariya/Open-Telemetry-Template) | Observability starter — OpenTelemetry, Prometheus, Grafana on a Node.js/TypeScript API. |
 
