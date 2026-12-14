@@ -5,6 +5,7 @@
 - 🏦 I build **CBUAE-regulated Open Finance** and event-driven payment systems
 - 🐍 **Python** and **TypeScript** in production — FastAPI, Django, Node.js, React
 - 🤖 Ship **agentic AI tooling** — LangChain, LangGraph, RAG, vector search
+- 📚 **Learning in public**: I push LLM and Python lessons almost daily so others can learn alongside me
 - ✍️ I write about system design and applied AI at **[Let's Develop Better](https://deepakatariya.substack.com)**
 - 📄 Full background on my **[portfolio](https://deepakatariya.github.io/)**
 
@@ -22,8 +23,8 @@
 
 | Repo | Why look |
 |------|----------|
-| [**learn-llm-with-atariya**](https://github.com/DeepakAtariya/learn-llm-with-atariya) | LLM fundamentals from the primitives up — tokens, embeddings, semantic search, a provider-agnostic chat wrapper. Notes next to runnable code. |
-| [**python-fundamentals**](https://github.com/DeepakAtariya/python-fundamentals) | The Python that shows up in real backend code — decorators, generators, context managers, dunders — plus DSA patterns. |
+| [**learn-llm-with-atariya**](https://github.com/DeepakAtariya/learn-llm-with-atariya) | LLM fundamentals from the primitives up — tokens, embeddings, semantic search, a provider-agnostic chat wrapper, prompt design. Notes next to runnable code, updated daily. |
+| [**python-fundamentals**](https://github.com/DeepakAtariya/python-fundamentals) | Core Python that shows up in real backend code — OOP, decorators, generators, context managers, `collections` — plus DSA interview patterns. |
 | [**Open-Telemetry-Template**](https://github.com/DeepakAtariya/Open-Telemetry-Template) | Observability starter — OpenTelemetry, Prometheus, Grafana on a Node.js/TypeScript API. |
 
 ## 📊 Stats
