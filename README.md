@@ -2,7 +2,7 @@
 
 **Full-Stack Engineer — Fintech & AI** · Dubai, UAE
 
-- 🏦 I build **CBUAE-regulated Open Finance** and event-driven payment systems
+- 🏦 I've built **CBUAE-regulated Open Finance** and event-driven payment systems
 - 🐍 **Python** and **TypeScript** in production — FastAPI, Django, Node.js, React
 - 🤖 Ship **agentic AI tooling** — LangChain, LangGraph, RAG, vector search
 - 📚 **Learning in public**: I push LLM and Python lessons almost daily so others can learn alongside me
